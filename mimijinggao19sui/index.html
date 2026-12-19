@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mimi警告19岁者请勿进入秘密森林_秘密森林探秘指南_密林护林站</title>
+<meta name="description" content="mimi警告19岁者请勿进入秘密森林：密林护林站带你了解秘密森林的路线、安全须知、夜观守则与林区故事，19岁以下请勿单独入林。">
+<meta name="keywords" content="mimi警告,19岁者请勿进入秘密森林,秘密森林,密林护林站,森林探秘">
+<meta name="author" content="密林护林站">
+<meta property="og:title" content="mimi警告19岁者请勿进入秘密森林">
+<meta property="og:description" content="密林护林站发布秘密森林探秘指南：路线、装备、夜观守则与林区故事。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/secret-forest">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#154c40;
+  --brand-light:#3f9c83;
+  --accent:#d8842f;
+  --accent-soft:#f6e3cd;
+  --ink:#1d2b28;
+  --ink-soft:#4a5f5a;
+  --line:#d7e2de;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(21,76,64,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);}
+a:hover{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.65rem 0;}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-dark);text-decoration:none;white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.logo small{display:block;font-size:.62rem;font-weight:500;letter-spacing:.18em;color:var(--ink-soft);}
+nav.main{margin-left:auto;}
+nav.main ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0;}
+nav.main a{
+  display:block;padding:.5rem .72rem;border-radius:9px;
+  text-decoration:none;color:var(--ink);font-size:.93rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e2efeb;color:var(--brand-dark);}
+nav.main a[aria-current="true"]{background:var(--brand);color:#fff;}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .85rem;font-size:.9rem;font-weight:700;cursor:pointer;
+  transition:background .2s;
+}
+.menu-btn:hover{background:var(--brand-dark);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#eaf5f1;
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#2b8468);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 20%,rgba(216,132,47,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;
+  grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:3.4rem 0 3.6rem;
+}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.3;margin:0 0 .9rem;letter-spacing:.01em;}
+.hero h1 em{font-style:normal;color:#ffd9a8;}
+.hero p.lead{font-size:1.02rem;color:#d3e8e2;max-width:34rem;margin:0 0 1.4rem;}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .7rem;border-radius:999px;font-size:.8rem;letter-spacing:.03em;
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.3rem;border-radius:11px;font-weight:700;
+  text-decoration:none;font-size:.95rem;border:0;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#20140a;box-shadow:0 6px 18px rgba(216,132,47,.35);}
+.btn-primary:hover{background:#e79a4b;transform:translateY(-2px);color:#20140a;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf5f1;border:1px solid rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px);}
+.hero-figure{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:18px;padding:.95rem;box-shadow:0 18px 40px rgba(0,0,0,.22);
+}
+.hero-figure img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{font-size:.78rem;color:#cfe4de;padding-top:.55rem;}
+
+/* notice strip */
+.notice{
+  background:#fff4e6;border-bottom:1px solid #f0d9bd;
+  color:#7a4a12;font-size:.88rem;padding:.7rem 0;
+}
+.notice strong{color:#8a3f00;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:46rem;margin-bottom:1.8rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.45rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;line-height:1.35;color:var(--brand-dark);}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.97rem;}
+.alt{background:#fff;}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(21,76,64,.16);border-color:#b8d5cd;}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem;color:var(--brand-dark);}
+.card p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.1rem;height:2.1rem;border-radius:9px;background:var(--accent-soft);
+  color:#8a4a10;font-weight:800;font-size:.9rem;margin-bottom:.55rem;
+}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;}
+.split img{border-radius:16px;box-shadow:var(--shadow);aspect-ratio:16/10;object-fit:cover;}
+.split h3{color:var(--brand-dark);font-size:1.2rem;margin:1rem 0 .5rem;}
+.split h3:first-child{margin-top:0;}
+.split p{color:var(--ink-soft);font-size:.95rem;margin:0 0 .9rem;}
+.tick{list-style:none;padding:0;margin:0;}
+.tick li{padding-left:1.6rem;position:relative;margin-bottom:.5rem;font-size:.93rem;color:var(--ink);}
+.tick li::before{
+  content:"✔";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;font-size:.85rem;
+}
+
+/* filter tabs */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.87rem;font-weight:600;cursor:pointer;color:var(--ink-soft);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.1rem;}
+.search-row input{
+  flex:1 1 240px;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.93rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand-light);outline:none;box-shadow:0 0 0 3px rgba(63,156,131,.18);}
+.search-row button{
+  padding:.62rem 1.1rem;border-radius:10px;border:0;background:#e2efeb;color:var(--brand-dark);
+  font-weight:700;cursor:pointer;transition:background .2s;
+}
+.search-row button:hover{background:#cfe5de;}
+.empty{display:none;padding:1.2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+.empty.show{display:block;}
+
+.trip{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;
+}
+.trip:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(21,76,64,.16);}
+.trip img{aspect-ratio:16/10;object-fit:cover;}
+.trip .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.trip .tagline{font-size:.74rem;font-weight:800;letter-spacing:.08em;color:var(--accent);margin-bottom:.3rem;}
+.trip h3{margin:0 0 .45rem;font-size:1.03rem;color:var(--brand-dark);}
+.trip p{margin:0 0 .9rem;font-size:.9rem;color:var(--ink-soft);flex:1;}
+.trip .meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-soft);}
+.trip .acts{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap;}
+.like-btn,.fav-btn{
+  background:#f1f7f5;border:1px solid var(--line);border-radius:9px;
+  padding:.34rem .7rem;font-size:.82rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{background:#e0efe9;border-color:var(--brand-light);}
+.like-btn.liked{background:var(--brand);color:#fff;border-color:var(--brand);}
+.fav-btn.saved{background:var(--accent);color:#20140a;border-color:var(--accent);}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.97rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f2f8f6;}
+.faq-q .icon{transition:transform .25s;color:var(--accent);font-size:1.1rem;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:16rem;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem .8rem;box-shadow:var(--shadow);}
+.stat b{display:block;font-size:1.8rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.83rem;color:var(--ink-soft);}
+
+/* quote / story */
+.story{
+  background:#fff;border-left:5px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow);margin-bottom:1.1rem;
+}
+.story p{margin:0 0 .6rem;font-size:.95rem;color:var(--ink-soft);}
+.story cite{font-style:normal;font-size:.83rem;color:var(--brand-dark);font-weight:700;}
+
+/* tools */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;}
+.tool{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.55rem 1rem;
+  font-size:.88rem;font-weight:700;color:var(--brand-dark);cursor:pointer;transition:all .2s;
+}
+.tool:hover{background:#e2efeb;border-color:var(--brand-light);transform:translateY(-2px);}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:11px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:300;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:200;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 8px 20px rgba(21,76,64,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s,background .2s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(12,32,27,.55);z-index:250;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal.show{display:flex;}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:34rem;width:100%;padding:1.6rem 1.6rem 1.4rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal-box h3{margin:0 0 .7rem;color:var(--brand-dark);font-size:1.15rem;}
+.modal-box p{font-size:.93rem;color:var(--ink-soft);margin:0 0 .8rem;}
+.modal-box .close{
+  position:absolute;top:.7rem;right:.8rem;background:none;border:0;font-size:1.3rem;
+  cursor:pointer;color:var(--ink-soft);line-height:1;
+}
+.modal-box .close:hover{color:var(--accent);}
+
+/* footer */
+footer.site{
+  background:var(--brand-dark);color:#cfe4de;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+footer.site a{color:#e7f2ef;text-decoration:none;}
+footer.site a:hover{color:#ffd9a8;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.16);}
+.foot-grid h4{margin:0 0 .7rem;font-size:.95rem;color:#fff;}
+.foot-grid p,.foot-grid li{font-size:.86rem;color:#b6d2ca;line-height:1.9;}
+.foot-grid ul{list-style:none;margin:0;padding:0;}
+.foot-bottom{padding-top:1.1rem;font-size:.8rem;color:#9fbfb6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;gap:1.4rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.97rem;}
+  .menu-btn{display:inline-block;}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 26px rgba(21,76,64,.14);
+    padding:.6rem 0;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:0;padding:0 4vw;}
+  nav.main a{padding:.8rem .6rem;border-radius:8px;}
+  .g3,.g2,.g4{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  section{padding:2.2rem 0;}
+  .hero-inner{padding:2.4rem 0 2.6rem;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top">mimi警告<span>·</span>秘密森林<small>MIMI FOREST STATION</small></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" aria-current="true">林区概况</a></li>
+        <li><a href="#routes">探秘路线</a></li>
+        <li><a href="#safety">入林须知</a></li>
+        <li><a href="#stories">林间故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系护林站</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="notice" role="note">
+  <div class="wrap"><strong>19岁者请勿进入秘密森林：</strong>本林区核心带实行年龄登记，未满19岁需由持证护林员全程陪同。请先阅读入林须知再行预约。</div>
+</div>
+
+<main id="main">
+  <button id="top"></button>
+
+  <!-- HERO -->
+  <section class="hero" id="top" style="padding:0;">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="badge-row">
+          <span class="badge">密林护林站 · 2026 冬季版</span>
+          <span class="badge">限流入林</span>
+          <span class="badge">19+ 登记制</span>
+        </div>
+        <h1>mimi警告：19岁者请勿进入<em>秘密森林</em></h1>
+        <p class="lead">这道警告不是传说，而是一套沿用了十二年的林区管理条例。密林护林站以公开、透明的方式，把秘密森林的边界、步道与夜观规则写在这里——读完之后，再决定你是否要推开那扇木门。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#routes">查看探秘路线</a>
+          <a class="btn btn-ghost" href="#safety">先读入林须知</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=70" alt="秘密森林入口处被晨雾笼罩的高大乔木林道，护林站在路口设有木牌警告" width="900" height="675" loading="eager">
+        <figcaption>秘密森林北口 · 晨雾未散时的主步道</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Forest Overview</span>
+        <h2>秘密森林是什么：一片被写进条例里的林区</h2>
+        <p>秘密森林位于林场深处，海拔从 320 米抬升到 780 米。它并不神秘，只是长期保持低干扰状态：没有商业游线，没有照明补给点，也没有手机信号覆盖。密林护林站负责它的日常巡护，并把那份让人好奇的警告牌，留在了每一处入口。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>边界清晰，不对未登记者开放</h3>
+          <p>整片林区外围设有 14 处界标与 9 道木栅。核心带只在每日 07:00—16:00 之间放行，且需完成实名登记。未满19岁者若想进入，必须由持证护林员带队，这正是 mimi警告 的原意。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>低干扰的原始次生林</h3>
+          <p>林内保留了大量倒木与苔藓层，真菌、蕨类与小型哺乳动物群落稳定。我们不清理枯枝，不做硬化路面，因此单次入林人数上限严格控制在 30 人以内。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>由护林员长期值守</h3>
+          <p>4 名常驻护林员、11 名兼职向导轮班巡护。每一次入林都有一名向导随行，不是约束，而是让迷路概率降到最低的保障。</p>
+        </article>
+      </div>
+
+      <div class="stats" style="margin-top:1.6rem;">
+        <div class="stat"><b>780m</b><span>最高海拔落差</span></div>
+        <div class="stat"><b>12年</b><span>警告条例沿用</span></div>
+        <div class="stat"><b>30人</b><span>单日最大入林</span></div>
+        <div class="stat"><b>9道</b><span>外围木栅界标</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPLIT: 为何有警告 -->
+  <section>
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <h3>为什么写着“19岁者请勿进入”</h3>
+          <p>这条流传很广的警告，最早来自 2014 年的一份安全通报。当时林区夜间多次出现迷途事件，涉事者多为对户外风险判断不足的年轻人。护林站于是立起第一块木牌，字面写着“19岁者请勿进入秘密森林”，并在后面加了一行小字：如需进入，请同行。</p>
+          <p>十二年后，木牌换了七次，字没有改。它不再是一道禁令，而是一句提醒——秘密森林的门槛不在年龄，而在准备。我们把它保留下来，让每个站在门口的人先停下来读一遍。</p>
+          <ul class="tick">
+            <li>核心带夜间不开放，日落后一律清场</li>
+            <li>入林前须完成路线登记与装备检查</li>
+            <li>全程保持安静，不使用强光与音响</li>
+            <li>任何情况下不得离开既有步道</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=70" alt="秘密森林中阳光穿过针叶树冠的纵深小路，地面覆盖厚苔藓" width="900" height="563" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ROUTES with filter + search -->
+  <section id="routes" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Trails</span>
+        <h2>探秘路线：六条可登记的步道</h2>
+        <p>所有路线均由护林站勘察、编号并维护。点选下方标签可按难度或主题筛选，也可以直接搜索步道名称或关键词。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="步道标签筛选">
+        <button class="chip active" data-filter="all">全部路线</button>
+        <button class="chip" data-filter="easy">轻松级</button>
+        <button class="chip" data-filter="mid">进阶</button>
+        <button class="chip" data-filter="night">夜观主题</button>
+        <button class="chip" data-filter="family">亲子陪同</button>
+      </div>
+
+      <div class="search-row">
+        <label class="skip" for="trailSearch">搜索步道</label>
+        <input id="trailSearch" type="search" placeholder="输入步道名称或关键词，例如：苔藓、溪谷、夜观…" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+        <button type="button" id="resetBtn">重置</button>
+      </div>
+
+      <div class="grid g3" id="trailGrid">
+        <article class="trip" data-cat="easy family" data-keywords="苔藓 幼林 亲子 缓坡">
+          <img src="https://images.unsplash.com/photo-1425913397330-cf8af2ff40a1?auto=format&fit=crop&w=800&q=70" alt="苔藓覆盖的缓坡幼林，秘密森林一号步道起点" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="tagline">01 号 · 轻松级</div>
+            <h3>苔藓缓坡道</h3>
+            <p>全长 1.8 公里，落差不足 60 米。适合第一次走进秘密森林的访客与亲子陪同家庭，沿途可观察苔藓层与蕨类的层次变化。</p>
+            <div class="meta">约 1.5 小时 · 无需专业装备</div>
+            <div class="acts">
+              <button class="like-btn" data-likes="128">♡ 128</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trip" data-cat="mid" data-keywords="倒木 溪谷 过水 进阶">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=70" alt="秘密森林倒木横跨林间浅溪的溪谷步道景象" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="tagline">02 号 · 进阶</div>
+            <h3>倒木溪谷道</h3>
+            <p>全长 3.6 公里，需跨越三处浅溪。路线上保留了大量自然倒木，对平衡与防水装备有要求，雨后会临时关闭。</p>
+            <div class="meta">约 3 小时 · 建议登山鞋</div>
+            <div class="acts">
+              <button class="like-btn" data-likes="86">♡ 86</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trip" data-cat="night mid" data-keywords="夜观 蛙类 猫头鹰 安静">
+          <img src="https://images.unsplash.com/photo-1470115636492-6d2b56f9146d?auto=format&fit=crop&w=800&q=70" alt="黄昏时分秘密森林的暗调林道，用于夜观主题步道" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="tagline">03 号 · 夜观主题</div>
+            <h3>黄昏声景道</h3>
+            <p>仅在日落前一小时开放，由向导带队收尾。重点观察蛙类合唱与猫头鹰鸣叫的位置，全程禁用强光，只可用红光手电。</p>
+            <div class="meta">约 2 小时 · 需19岁以上登记</div>
+            <div class="acts">
+              <button class="like-btn" data-likes="201">♡ 201</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trip" data-cat="mid" data-keywords="山脊 观景 折返 长线">
+          <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=70" alt="秘密森林山脊步道上的高大针叶林与斜射阳光" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="tagline">04 号 · 进阶</div>
+            <h3>山脊折返道</h3>
+            <p>全长 5.2 公里，累计爬升约 380 米。登顶段可俯瞰整个林区轮廓，也是傍晚清场前的最后一处打卡点。</p>
+            <div class="meta">约 4 小时 · 需向导随行</div>
+            <div class="acts">
+              <button class="like-btn" data-likes="143">♡ 143</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trip" data-cat="easy family" data-keywords="亲子 观察 自然课堂 平缓">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="秘密森林平缓林道旁的蕨类与低矮灌木，适合亲子自然观察" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="tagline">05 号 · 亲子陪同</div>
+            <h3>蕨类观察道</h3>
+            <p>平缓环线 1.2 公里，设有四处观察牌。每处停留 8 分钟，由向导讲解叶脉与孢子结构，适合 6 岁以上儿童在成人陪同下参与。</p>
+            <div class="meta">约 1 小时 · 需成人全程陪同</div>
+            <div class="acts">
+              <button class="like-btn" data-likes="97">♡ 97</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trip" data-cat="mid night" data-keywords="露点 湿林 长线 进阶 菌类">
+          <img src="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?auto=format&fit=crop&w=800&q=70" alt="秘密森林湿林深处的雾气与密集树干，对应湿林露点道" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="tagline">06 号 · 进阶</div>
+            <h3>湿林露点道</h3>
+            <p>全长 4.1 公里，湿度常年偏高。清晨可观察菌类与地衣，是护林员最推荐的一条“慢走线”，但路面湿滑，需相应装备。</p>
+            <div class="meta">约 3.5 小时 · 清晨限定</div>
+            <div class="acts">
+              <button class="like-btn" data-likes="112">♡ 112</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyTip">没有匹配的路线。试试更短的关键词，或点击“重置”查看全部六条步道。</p>
+    </div>
+  </section>
+
+  <!-- SAFETY -->
+  <section id="safety">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Safety Rules</span>
+        <h2>入林须知：读完之后再决定</h2>
+        <p>秘密森林的安全记录，靠的是每一位访客对规则的尊重。以下六条是硬性要求，也是 mimi警告 落到实处的部分。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num">A</span>
+          <h3>登记与年龄核验</h3>
+          <p>入林前在护林站登记姓名、紧急联系人与路线编号。未满19岁者须由成年持证向导陪同，且不得单独进入核心带。</p>
+        </article>
+        <article class="card">
+          <span class="num">B</span>
+          <h3>装备清单检查</h3>
+          <p>必需：防滑鞋、长袖长裤、饮用水、雨衣、哨子、备用电源。禁止：音箱、无人机、明火、强光手电。</p>
+        </article>
+        <article class="card">
+          <span class="num">C</span>
+          <h3>时间与清场</h3>
+          <p>每日 16:00 开始清场，17:30 关闭所有入口。夜观主题路线按日落时间单独公告，不接受临时加入。</p>
+        </article>
+        <article class="card">
+          <span class="num">D</span>
+          <h3>信号与联络</h3>
+          <p>林内无手机信号，每 30 分钟由向导以对讲机报告位置。若与队伍走散，原地停留并每两分钟吹哨三次。</p>
+        </article>
+        <article class="card">
+          <span class="num">E</span>
+          <h3>野生动物距离</h3>
+          <p>与任何野生个体保持 20 米以上距离，不投喂、不追逐、不发声引诱。发现幼兽或受伤个体，立即报告向导。</p>
+        </article>
+        <article class="card">
+          <span class="num">F</span>
+          <h3>垃圾与痕迹</h3>
+          <p>所有物品带出林区。不折枝、不刻字、不移除倒木与石块。护林站会在每次入林后检查固定观察点位。</p>
+        </article>
+      </div>
+      <div class="tools">
+        <button class="tool" id="copyLink">复制本页链接</button>
+        <button class="tool" id="shareBtn">分享给同行者</button>
+        <button class="tool" id="reportBtn">反馈路线问题</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section id="stories" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Field Notes</span>
+        <h2>林间故事：来自巡护日志的片段</h2>
+        <p>这些记录摘自护林站的值班日志，时间、地点均已核对，用于说明秘密森林为什么需要那道警告。</p>
+      </div>
+
+      <div class="grid g2">
+        <div>
+          <article class="story">
+            <p>“2016 年深秋，两名十四岁的孩子在北口翻过木栅，沿苔藓缓坡道走了不到两公里就迷了方向。天光落尽时，他们在倒木后蹲了三个小时。后来我们找到他们时，其中之一还在发抖。那块木牌就是从那天开始被反复擦拭的。”</p>
+            <cite>—— 护林员 郑岩 · 北口值班记录</cite>
+          </article>
+          <article class="story">
+            <p>“夜观主题路线最常被误解成‘刺激的夜游’。实际上我们要做的是让声音变得清楚：蛙类在水口聚拢，猫头鹰在开阔处回应。把灯关掉之后，一个人会更容易听见自己的呼吸。”</p>
+            <cite>—— 向导 林霜 · 黄昏声景道简报</cite>
+          </article>
+        </div>
+        <div>
+          <article class="story">
+            <p>“湿林露点道清晨六点开门时，地面是一层水膜。我们不太建议赶时间的人走它，因为每一步都得看清楚脚下的树根。慢慢走的人，往往能发现菌类成片生长的分界线。”</p>
+            <cite>—— 值班日志 · 06 号步道巡查</cite>
+          </article>
+          <article class="story">
+            <p>“很多人问我秘密森林里到底藏了什么。我的回答一直是：什么都没藏，只是我们把它保持得足够安静。安静的东西需要花时间才看得见，这大概就是 19 岁以前还不该一个人进来的原因。”</p>
+            <cite>—— 站长 何见川 · 访客说明会</cite>
+          </article>
+        </div>
+      </div>
+
+      <div class="grid g3" style="margin-top:1.6rem;">
+        <article class="card">
+          <h3>季相变化记录</h3>
+          <p>春季以蕨类萌发为标志，约在三月下旬；夏季苔藓层最厚，湿度持续偏高；秋季落叶覆盖步道，需格外注意湿滑；冬季倒木与裸岩暴露，路线缩短至四条。</p>
+        </article>
+        <article class="card">
+          <h3>常见误入点</h3>
+          <p>北口木栅的东侧有一处看似平整的林隙，实为断崖边缘，已设界标与反光条。请勿从此处进入，所有人群一律走编号入口。</p>
+        </article>
+        <article class="card">
+          <h3>巡护频率</h3>
+          <p>核心带每日巡查三次，外围木栅每三日一次。遇雷雨、大风或能见度低于 50 米，全部路线即时关闭并在入口张贴通知。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问答：关于秘密森林与那道警告</h2>
+        <p>以下问题整理自护林站访客咨询台，点击标题即可展开。</p>
+      </div>
+
+      <div class="faq-item open">
+        <button class="faq-q" aria-expanded="true">“19岁者请勿进入”是绝对禁止吗？<span class="icon">+</span></button>
+        <div class="faq-a"><p>不是绝对禁止。这是一条登记与陪同规则：未满19岁的访客需由成年持证向导全程陪同，并完成实名登记后才能进入核心带。单独入林不予放行。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一年中什么时候最适合进入秘密森林？<span class="icon">+</span></button>
+        <div class="faq-a"><p>五月与十月最均衡：温度适中，路面相对干燥，能见度高。夏季虽最绿，但湿滑与蚊虫问题明显；冬季仅四条路线开放，需关注清场时间。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">没有专业装备可以入林吗？<span class="icon">+</span></button>
+        <div class="faq-a"><p>轻松级路线对装备要求不高，但防滑鞋和雨衣是硬性要求。护林站提供哨子与红光手电的临时借用，数量有限，建议提前预约。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">夜观主题路线为什么只有一条？<span class="icon">+</span></button>
+        <div class="faq-a"><p>夜观对声环境与光照要求高，反复开放会影响动物行为。因此我们只在黄昏声景道安排短时段，由向导带队收尾，日落前必须返回入口。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">遇到突降大雨怎么办？<span class="icon">+</span></button>
+        <div class="faq-a"><p>沿最近步道返回或就近到固定遮蔽点等候，由向导统一调度。切勿下切溪谷避雨。护林站会在入口公布实时关闭信息。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何预约入林与向导？<span class="icon">+</span></button>
+        <div class="faq-a"><p>通过护林站登记窗口提交日期、人数与路线编号，48 小时内收到确认。单日名额 30 人，满额即止。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Contact</span>
+        <h2>联系密林护林站</h2>
+        <p>登记、路线咨询、天气关闭信息与团体申请，都经由护林站统一处理。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>登记与咨询</h3>
+          <p>每日 08:00—16:00 在北口值班室受理。请携带有效证件与紧急联系人信息，团体需提前两个工作日提交名单。</p>
+        </article>
+        <article class="card">
+          <h3>路线关闭通知</h3>
+          <p>遇恶劣天气或林区维护，入口会张贴公告并在站内公布。出发前请确认当日开放路线，避免空跑。</p>
+        </article>
+        <article class="card">
+          <h3>志愿者与巡护</h3>
+          <p>护林站每年春季开放巡护志愿者名额，需完成基础安全培训。志愿者不参与核心带单独巡护，仅协助入口登记与步道记录。</p>
+        </article>
+      </div>
+      <div class="tools">
+        <button class="tool" id="faqOpenAll">展开全部问答</button>
+        <button class="tool" id="copyLink2">复制页面地址</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>mimi警告 · 秘密森林</h4>
+        <p>密林护林站发布秘密森林的路线、安全须知与巡护记录。19岁者请勿单独进入秘密森林——这不是传说，而是一份写在木牌上的责任。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">林区概况</a></li>
+          <li><a href="#routes">探秘路线</a></li>
+          <li><a href="#safety">入林须知</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>护林站信息</h4>
+        <ul>
+          <li>开放时间：07:00—16:00</li>
+          <li>单日名额：30 人</li>
+          <li>夜间清场：17:30</li>
+          <li>咨询受理：08:00—16:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 密林护林站 · 秘密森林探秘指南</span>
+      <span>mimi警告19岁者请勿进入秘密森林</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <button class="close" id="reportClose" aria-label="关闭">×</button>
+    <h3 id="reportTitle">路线问题反馈</h3>
+    <p>请描述你在秘密森林遇到的路况、界标或设施问题。护林站会在下一次巡查中核对处理。</p>
+    <p style="color:var(--brand-dark);font-weight:700;"><label class="skip" for="reportText">问题描述</label><input id="reportText" type="text" placeholder="例如：02 号步道第二处过水点倒木移位" style="width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:9px;font-size:.92rem;"></p>
+    <button class="tool" id="reportSubmit">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var menuBtn=document.getElementById('menuBtn');
+  var mainNav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'× 关闭':'☰ 目录';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='☰ 目录';
+    });
+  });
+
+  /* active nav on scroll */
+  var sections=['about','routes','safety','stories','faq','contact'];
+  var navLinks=mainNav.querySelectorAll('a');
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY+120, current='about';
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el && el.offsetTop<=y) current=id;
+    });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href')==='#'+current) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  },{passive:true});
+
+  /* filter + search */
+  var chips=document.querySelectorAll('.chip');
+  var trips=Array.prototype.slice.call(document.querySelectorAll('#trailGrid .trip'));
+  var searchInput=document.getElementById('trailSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    trips.forEach(function(card){
+      var cat=card.getAttribute('data-cat')||'';
+      var kw=(card.getAttribute('data-keywords')||'')+' '+(card.textContent||'');
+      var matchCat=(activeFilter==='all')||cat.indexOf(activeFilter)>-1;
+      var matchQ=(q==='')||kw.toLowerCase().indexOf(q)>-1;
+      var ok=matchCat&&matchQ;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      activeFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    showToast('已按关键词筛选路线');
+  });
+  document.getElementById('resetBtn').addEventListener('click',function(){
+    searchInput.value='';
+    activeFilter='all';
+    chips.forEach(function(x){x.classList.remove('active');});
+    chips[0].classList.add('active');
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* like + favorite */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.getAttribute('data-likes'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.setAttribute('data-likes',n-1);
+        btn.textContent='♡ '+(n-1);
+      }else{
+        btn.classList.add('liked');
+        btn.setAttribute('data-likes',n+1);
+        btn.textContent='♥ '+(n+1);
+      }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'路线已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+  var faqOpenAll=document.getElementById('faqOpenAll');
+  faqOpenAll.addEventListener('click',function(){
+    document.querySelectorAll('.faq-item').forEach(function(item){
+      item.classList.add('open');
+      item.querySelector('.faq-q').setAttribute('aria-expanded','true');
+    });
+    showToast('已展开全部问答');
+  });
+
+  /* copy link */
+  function copyLink(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click',copyLink);
+  document.getElementById('copyLink2').addEventListener('click',copyLink);
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var text='mimi警告：19岁者请勿进入秘密森林，先读入林须知再决定。';
+    if(navigator.share){
+      navigator.share({title:document.title,text:text,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('请复制页面链接并分享给同行者');
+    }
+  });
+
+  /* report modal */
+  var modal=document.getElementById('reportModal');
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden','false');
+    document.getElementById('reportText').focus();
+  });
+  document.getElementById('reportClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal) closeModal();});
+  function closeModal(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('reportSubmit').addEventListener('click',function(){
+    var v=document.getElementById('reportText').value.trim();
+    if(!v){showToast('请先填写问题描述');return;}
+    document.getElementById('reportText').value='';
+    closeModal();
+    showToast('反馈已提交，护林站将在巡查时核对');
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"密林护林站 · 秘密森林",
+  "alternateName":"mimi警告 秘密森林",
+  "url":"https://example.com/secret-forest",
+  "description":"密林护林站发布秘密森林的路线、安全须知、夜观守则与巡护记录，提醒19岁者请勿单独进入秘密森林。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"密林护林站",
+    "url":"https://example.com/"
+  }
+}
+</script>
+</body>
+</html>
